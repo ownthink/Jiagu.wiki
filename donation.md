@@ -1,6 +1,6 @@
 ### 捐赠列表（您的鼓励是作者开源的最大动力）已下按金额、时间排序
 
-<p>一滴水<a href="http://www.aiwym.com/"target="_blank">[AI文艺猫]</a>微信101.01元</p>
+<p>一滴水<a href="http://www.aiwym.com/"target="_blank"> [AI文艺猫] </a>微信101.01元</p>
 
 弦 人工智能爱好者 支付宝100元
 

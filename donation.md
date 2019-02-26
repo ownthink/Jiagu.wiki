@@ -5,7 +5,7 @@
 
 一滴水    [AI文艺猫](http://www.aiwym.com/)    微信101.01元
 
-张涛    [taozhang.ink](taozhang.ink)    支付宝100元
+张涛    [taozhang.ink](https://taozhang.ink/)    支付宝100元
 
 弦    人工智能爱好者    支付宝100元
 

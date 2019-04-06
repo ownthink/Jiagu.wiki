@@ -5,6 +5,8 @@
 
 一滴水    [AI文艺猫](http://www.aiwym.com/)    微信101.01元
 
+大林     [秒拍](http://www.miaopai.com/)        微信100元
+
 王子璇    [燕山大学](https://www.ysu.edu.cn/)研二                     支付宝100元
 
 张涛    [taozhang.ink](https://taozhang.ink/)    支付宝100元

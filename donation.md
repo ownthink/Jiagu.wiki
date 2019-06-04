@@ -33,6 +33,8 @@ Bramble [人工智障爱好者](https://medium.com/@bramblexu)   微信50元 备
 
 ZB    微信28元
 
+邓海艾    [佳都科技](https://www.pcitech.com/)    qq红包20元
+
 杨彪    成都美呗网    微信20元
 
 *徐迪    支付宝20元    备注：希望思知越做越好~ --Dylan

@@ -25,6 +25,8 @@
 
 Jacket        支付宝100元
 
+刘记    [人工智障网](https://www.aiaor.com/)    QQ红包50元
+
 王翔    支付宝50元    备注：王翔 受益者 
 
 Bramble [人工智障爱好者](https://medium.com/@bramblexu)   微信50元 备注：很棒的工作，加油！

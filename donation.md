@@ -37,6 +37,10 @@ Bramble [人工智障爱好者](https://medium.com/@bramblexu)   微信50元 备
 
 ZB    微信28元
 
+黄忠文    qq红包20元
+
+北京-李丽欣    微信20元
+
 陈亚阁    微信20元
 
 邓海艾    [佳都科技](https://www.pcitech.com/)    qq红包20元

@@ -39,6 +39,8 @@ Bramble [人工智障爱好者](https://medium.com/@bramblexu)   微信50元 备
 
 ZB    微信28元
 
+李然    微信20元
+
 北京-马运祥    QQ红包20元
 
 黄忠文    qq红包20元

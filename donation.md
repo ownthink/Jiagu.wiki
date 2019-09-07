@@ -25,6 +25,8 @@
 
 Jacket        支付宝100元
 
+*雨           微信50元
+
 Carinal记哥哥    [人工智障网](https://www.aiaor.com/)    QQ红包50元
 
 王翔    支付宝50元    备注：王翔 受益者 

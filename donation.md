@@ -29,6 +29,8 @@
 
 Jacket        支付宝100元
 
+y*g    微信88.88元
+
 *雨           微信50元
 
 Carinal记哥哥    [人工智障网](https://www.aiaor.com/)    QQ红包50元

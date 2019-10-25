@@ -57,6 +57,8 @@ Bramble [人工智障爱好者](https://medium.com/@bramblexu)   微信50元 备
 
 ZB    微信28元
 
+村口的刘会计    微信20元
+
 董洋    微信20元
 
 *锴    支付宝20元

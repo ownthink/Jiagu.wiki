@@ -67,6 +67,8 @@ y*g    微信88.88元
 
 AlexLu    微信52.1元    
 
+*仙    微信50元    备注：Jiagu很不错，加油啊
+
 happylee    微信50元
 
 Jayce    微信50元

@@ -91,6 +91,8 @@ Bramble [人工智障爱好者](https://medium.com/@bramblexu)   微信50元 备
 
 李斌    人工智能爱好者    微信50元
 
+**娜    支付宝40元
+
 回忆i    微信30元
 
 链畅科技    微信30元
@@ -102,8 +104,6 @@ Bramble [人工智障爱好者](https://medium.com/@bramblexu)   微信50元 备
 ZB    微信28元
 
 *店    微信22元
-
-**娜    支付宝20元
 
 Jordan    微信20元
 
